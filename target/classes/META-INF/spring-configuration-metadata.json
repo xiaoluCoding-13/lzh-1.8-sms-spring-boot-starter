@@ -1,0 +1,68 @@
+{
+  "groups": [
+    {
+      "name": "aliyun.sms",
+      "type": "com.lzh.sms.props.AliYunSMSProperty",
+      "sourceType": "com.lzh.sms.props.AliYunSMSProperty"
+    }
+  ],
+  "properties": [
+    {
+      "name": "aliyun.sms.access-key-id",
+      "type": "java.lang.String",
+      "sourceType": "com.lzh.sms.props.AliYunSMSProperty"
+    },
+    {
+      "name": "aliyun.sms.connection-timeout",
+      "type": "java.time.Duration",
+      "description": "连接过期时间",
+      "sourceType": "com.lzh.sms.props.AliYunSMSProperty",
+      "defaultValue": "10s"
+    },
+    {
+      "name": "aliyun.sms.domain-url",
+      "type": "java.lang.String",
+      "description": "域名路径",
+      "sourceType": "com.lzh.sms.props.AliYunSMSProperty",
+      "defaultValue": "dysmsapi.aliyuncs.com"
+    },
+    {
+      "name": "aliyun.sms.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.lzh.sms.props.AliYunSMSProperty",
+      "defaultValue": false
+    },
+    {
+      "name": "aliyun.sms.end-point",
+      "type": "java.lang.String",
+      "description": "节点信息（默认不填）",
+      "sourceType": "com.lzh.sms.props.AliYunSMSProperty",
+      "defaultValue": "cn-hangzhou"
+    },
+    {
+      "name": "aliyun.sms.product",
+      "type": "java.lang.String",
+      "description": "产品名称",
+      "sourceType": "com.lzh.sms.props.AliYunSMSProperty",
+      "defaultValue": "Dysmsapi"
+    },
+    {
+      "name": "aliyun.sms.read-timeout",
+      "type": "java.time.Duration",
+      "description": "读取过期时间",
+      "sourceType": "com.lzh.sms.props.AliYunSMSProperty",
+      "defaultValue": "10s"
+    },
+    {
+      "name": "aliyun.sms.region-id",
+      "type": "java.lang.String",
+      "sourceType": "com.lzh.sms.props.AliYunSMSProperty"
+    },
+    {
+      "name": "aliyun.sms.secret",
+      "type": "java.lang.String",
+      "sourceType": "com.lzh.sms.props.AliYunSMSProperty"
+    }
+  ],
+  "hints": []
+}
